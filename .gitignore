@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.data/
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+supabase/.temp/
+supabase/.branches/
+.vercel
+.env*
+!.env.example
+.claude/worktrees/

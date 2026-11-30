@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #fafaf9;
+  --fg: #1c1917;
+  --muted: #78716c;
+  --line: #e7e5e4;
+  --card: #ffffff;
+  --accent: #1d4ed8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c0a09;
+    --fg: #f5f5f4;
+    --muted: #a8a29e;
+    --line: #292524;
+    --card: #1c1917;
+    --accent: #93c5fd;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+@media print {
+  :root {
+    --bg: #ffffff;
+    --fg: #000000;
+    --muted: #555555;
+    --line: #cccccc;
+    --card: #ffffff;
+    --accent: #1d4ed8;
+  }
+}
+
+/* Category colours for spend charts: one slot per tool kind, in the order of
+   KINDS (src/lib/spend.ts), which is the order stacks are drawn in. The slot
+   order is the dataviz reference palette's validated order, so neighbouring
+   categories stay distinguishable with colour-vision deficiency. */
+:root {
+  --cat-assistant: #2a78d6;
+  --cat-coding: #eb6834;
+  --cat-model_api: #1baf7a;
+  --cat-voice: #eda100;
+  --cat-agent_platform: #e87ba4;
+  --cat-automation: #008300;
+  --cat-infrastructure: #6250d6;
+  --cat-other: #e34948;
+  --grid: #e7e5e4;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --cat-assistant: #3987e5;
+    --cat-coding: #d95926;
+    --cat-model_api: #199e70;
+    --cat-voice: #c98500;
+    --cat-agent_platform: #d55181;
+    --cat-automation: #008300;
+    --cat-infrastructure: #9085e9;
+    --cat-other: #e66767;
+    --grid: #292524;
+  }
+}

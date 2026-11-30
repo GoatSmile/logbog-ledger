@@ -1,0 +1,44 @@
+{
+  "name": "logbog",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "next dev --port 5642",
+    "build": "next build",
+    "start": "next start --port 5642",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "seed": "tsx ops/seed.ts",
+    "import": "tsx ops/import.ts",
+    "dev-token": "tsx ops/dev-token.ts",
+    "load-spend": "tsx ops/load-spend.ts",
+    "fx": "tsx ops/fx.ts",
+    "seed:northwind": "tsx ops/seed-northwind.ts",
+    "export-spend": "tsx ops/export-spend.ts",
+    "analyze": "tsx ops/analyze.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.5.13",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "next": "^16.4.3",
+    "pg": "^8.23.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^24.19.2",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.0.5"
+  }
+}

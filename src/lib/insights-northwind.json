@@ -1,0 +1,66 @@
+{
+  "tenant": "Northwind (illustrative)",
+  "generatedAt": "2026-10-31T20:25:00.000Z",
+  "model": "Claude Opus 5.5 (in the build session, from this digest; not an API call)",
+  "source": "claude",
+  "digestHash": "3995d6f8d625681797a116e127fcf9fe15df5fbf1353712d2acc7fc8f6e48d50",
+  "headline": "AI spend reached DKK 39,332 in October, +24% on September, led by the Anthropic API, while 33% of spend still answers to no use case.",
+  "insights": [
+    {
+      "title": "Anthropic API spend is accelerating",
+      "body": "The Anthropic API went from DKK 1,408 in May to DKK 10,977 in October (7.8×), the largest increase of any service, and is now 28% of spend. Model APIs as a whole reached DKK 21,441, 55% of spend and +40% on September. Most of the October jump sits with the R&D coding agent.",
+      "kind": "trend",
+      "severity": "medium",
+      "evidenceLink": "/spend"
+    },
+    {
+      "title": "Coding assistants got much dearer per hour",
+      "body": "Coding assistants in R&D cost DKK 119 per hour saved in July and DKK 184 in October (+55%), while measured hours reached 52 of 80 claimed (65%). The hours come from a self-reported survey, so the extra spend is not yet shown to buy extra time.",
+      "kind": "risk",
+      "severity": "high",
+      "evidenceLink": "use-case:coding-assistants-in-r-d"
+    },
+    {
+      "title": "A third of spend has no owner",
+      "body": "DKK 12,818 (33%) of October spend is not attributed to any use case, mostly seat licences: ChatGPT Business (DKK 7,674), Claude Team (DKK 2,803) and Microsoft 365 Copilot (DKK 1,601). Nobody has to show what these return. One unmapped API key is labelled as belonging to a contractor who has left.",
+      "kind": "risk",
+      "severity": "high",
+      "evidenceLink": "/billing"
+    },
+    {
+      "title": "The scaled product assistant runs on an old evaluation",
+      "body": "The Manufacturing AI Assistant, which customers use in the product, was last evaluated on 21 July, 102 days ago, though the scale gate asks for an evaluation within 90 days. It is already at scale, so a fresh golden-set run is overdue.",
+      "kind": "risk",
+      "severity": "high",
+      "evidenceLink": "use-case:manufacturing-ai-assistant-in-the-product"
+    },
+    {
+      "title": "Measured hours trail the claims",
+      "body": "The 4 use cases measured in October saved 126 hours against 205 hours a month claimed (61%). Support triage is closest at 82%, but its cost per hour saved rose from DKK 83 to DKK 104 (+25%) and only 62% of its drafts go out without edits. Commissioning reports (40%) and RFP answers (36%) are well short.",
+      "kind": "risk",
+      "severity": "medium",
+      "evidenceLink": "/report"
+    },
+    {
+      "title": "RFP answers are stuck at the gate",
+      "body": "The RFP pilot's move to controlled production was rejected on 14 October: there is no evaluation yet, and answers must cite their sources before they reach customers. It saved 9 hours in October against 25 claimed. Without an evaluation it cannot move on, and it should not run indefinitely as a pilot.",
+      "kind": "action",
+      "severity": "medium",
+      "evidenceLink": "use-case:rfp-and-security-questionnaire-answers"
+    }
+  ],
+  "actions": [
+    {
+      "text": "Ask R&D to explain the October jump in Claude Code API spend, and to back the coding hours with a measure other than the survey before the spend grows further.",
+      "evidenceLink": "use-case:coding-assistants-in-r-d"
+    },
+    {
+      "text": "Have R&D re-run the AI Assistant's golden-set evaluation, so the scaled product feature is back within the 90-day rule.",
+      "evidenceLink": "use-case:manufacturing-ai-assistant-in-the-product"
+    },
+    {
+      "text": "Map the ChatGPT Business, Claude Team and Microsoft 365 Copilot seats to use cases or a named owner, and revoke the API key left by the departed contractor.",
+      "evidenceLink": "/billing"
+    }
+  ]
+}

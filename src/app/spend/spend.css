@@ -1,0 +1,24 @@
+/* Hover and focus on the Spend charts (TipLayer.tsx): the active mark stays,
+   the others in the same chart fade back, so the reader sees it respond. */
+.tip-layer [data-tip] {
+  outline: none;
+  transition: opacity 120ms ease-out;
+}
+.tip-layer:has([data-active]) [data-tip]:not([data-active]) {
+  opacity: 0.4;
+}
+.tip-layer [data-tip]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+#who-pays,
+#use-cases {
+  scroll-margin-top: 1.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tip-layer [data-tip] {
+    transition: none;
+  }
+}
